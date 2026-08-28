@@ -1,0 +1,30 @@
+ServiceName,RpoName,SchemeType,LastWeekCount,LastMonthCount,YearTillDate,Date
+Applications Received - Scheme wise,RPO Ahmedabad,Tatkaal,1600,1368,14930,29:09.8
+Applications Received - Gender wise,RPO Amritsar,FEMALE,1199,6583,72810,29:09.8
+Applications - Education Wise,RPO Bangalore,BETWEEN 6TH AND 9TH STANDARD,2078,2078,7699,03:38.8
+Applications - Age Wise Wise,RPO Bareilly,GreaterThan60,4585,1475,9524,29:09.8
+Applications - Age Wise Wise,RPO Bhopal,LessThan18,5873,2388,23018,29:09.8
+Applications - Education Wise,RPO Bhubaneshwar,10TH PASS AND ABOVE,820,3532,34676,29:09.8
+PV Processing Time,RPO Chandigarh,Within 21 Days,8612,41495,420028,29:09.8
+Applications Received - Scheme wise,RPO Chennai,Tatkaal,291,1104,11192,29:09.8
+PV Processing Time,RPO Cochin,Within 21 Days,5750,25366,238027,29:09.8
+Applications Received - Scheme wise,RPO Coimbatore,Normal,2557,12432,143869,29:09.8
+PV Processing Time,RPO Dehradun,Within 21 Days,1460,7157,69680,29:09.8
+PV Processing Time,RPO Delhi,Within 21 Days,6745,36024,395839,29:09.8
+Applications Received - Scheme wise,RPO Ghaziabad,Tatkaal,176,898,11213,29:09.8
+PV Processing Time,RPO Hyderabad,Within 21 Days,5774,27332,289615,29:09.8
+Applications Received - Scheme wise,RPO Jaipur,Normal,6131,30227,305331,29:09.8
+PV Processing Time,RPO Kolkata,Within 21 Days,3184,14274,167206,29:09.8
+Applications Received - Gender wise,RPO Kozhikode,MALE,6305,27756,255667,29:09.8
+PV Processing Time,RPO Lucknow,Within 21 Days,8486,44390,381930,29:09.8
+Applications Received - Gender wise,RPO Madurai,FEMALE,1320,6345,66060,29:09.8
+PV Processing Time,RPO Nagpur,Within 21 Days,1712,4526,58477,29:09.8
+Applications Received - Scheme wise,RPO Patna,Normal,5814,28401,253702,29:09.8
+PV Processing Time,RPO Pune,Within 21 Days,4486,17290,198151,29:09.8
+Applications Received - Gender wise,RPO Raipur,MALE,484,2685,29892,29:09.8
+PV Processing Time,RPO Shimla,Within 21 Days,775,3198,38222,29:09.8
+Applications Received - Scheme wise,RPO Srinagar,Normal,1290,4581,58101,29:09.8
+PV Processing Time,RPO Surat,Within 21 Days,2049,11551,116710,29:09.8
+Applications Received - Scheme wise,RPO Trichy,Normal,4588,12586,116878,03:38.8
+PV Processing Time,RPO Trivandrum,Within 21 Days,2447,10484,97339,29:09.8
+Applications Received - Scheme wise,RPO Visakhapatnam,Tatkaal,37,158,1934,29:09.8
